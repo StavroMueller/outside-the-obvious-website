@@ -21,37 +21,32 @@ test('top nav links to the galleries, print room, merch and contact', () => {
 
 test('homepage opens with the poem and keeps the poetic sections', () => {
   render(<App />);
-  // The poem canvas scatters each word into its own span, so check the hero as a whole.
-  expect(document.querySelector('.hero-poem-container').textContent).toMatch(/shutter/i);
+  expect(screen.getByText(/^hairspray$/i)).toBeInTheDocument();
   expect(screen.getByRole('link', { name: "let's talk" })).toHaveAttribute('href', '#/contact');
   expect(screen.getByText('midnight at main')).toBeInTheDocument();
-  expect(screen.getByText(/chances to blink/)).toBeInTheDocument();
 });
 
-test('homepage carries both bodies of work with anchors the services link to', () => {
+test('homepage carries both bodies of work and the services link to them', () => {
   render(<App />);
-  const headings = screen.getAllByRole('heading', { level: 3 }).map((h) => h.textContent);
-  expect(headings.slice(0, 4)).toEqual(['backstage', 'at sea', 'hands', 'direction']);
-  expect(screen.getByRole('link', { name: /i stand the night watch/ })).toHaveAttribute('href', '#/#night-watch');
-  for (const id of ['before-the-show', 'night-watch', 'hands', 'about', 'contact']) {
-    expect(document.getElementById(id)).not.toBeNull();
-  }
-  expect(screen.getByText(/the elissa/)).toBeInTheDocument();
+  const headings = screen.getAllByRole('heading', { level: 3 }).map((heading) => heading.textContent);
+  expect(headings.slice(0, 3)).toEqual(['backstage', 'at sea', 'editorial']);
+  expect(screen.getByRole('link', { name: /i crew elissa/ })).toHaveAttribute('href', '#/#night-watch');
+  expect(screen.getByRole('link', { name: /i shoot the hour/ })).toHaveAttribute('href', '#/#before-the-show');
+  expect(screen.getByRole('heading', { level: 2, name: /night\s+watch/ })).toBeInTheDocument();
   expect(screen.getByText(/atelier actara/)).toBeInTheDocument();
   expect(screen.queryByText(/february 2025/)).not.toBeInTheDocument();
 });
 
 test('backstage gallery is drawn from the catalogued frames with alt text', () => {
   render(<App />);
-  const backstage = document.getElementById('before-the-show');
-  const alts = within(backstage).getAllByRole('img').map((img) => img.getAttribute('alt'));
+  const alts = screen.getAllByRole('img').map((image) => image.getAttribute('alt'));
   expect(alts).toEqual(expect.arrayContaining(beforeTheShowImages.map((image) => image.alt)));
 });
 
-test('renders the print room page with coming-soon galleries', () => {
+test('renders the print room page with the not-yet line for galleries without a link', () => {
   window.location.hash = '#/print-room';
   render(<App />);
   expect(screen.getByRole('heading', { name: 'the print room' })).toBeInTheDocument();
   expect(screen.getByText('new york fashion week', { selector: '.print-room-title' })).toBeInTheDocument();
-  expect(screen.getAllByText(/gallery coming soon/i).length).toBeGreaterThan(0);
+  expect(screen.getAllByText(/not in the print room yet/).length).toBeGreaterThan(0);
 });

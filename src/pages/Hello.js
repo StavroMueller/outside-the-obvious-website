@@ -5,14 +5,11 @@ import PoemCanvas from '../components/PoemCanvas';
 const Hello = () => {
   const greetingPoem = `so
     we meet
-      in the flesh
+      in person
         (or close enough)
 
-    you found me
-      somewhere real
-        standing
-          touching
-            curious`;
+    you scanned my code
+      at a show`;
 
   const downloadVCard = () => {
     const vcard = `BEGIN:VCARD
@@ -88,7 +85,7 @@ END:VCARD`;
         </Link>
 
         <Link to="/gallery/street" className="hello-card">
-          <span className="hello-card-title">streets</span>
+          <span className="hello-card-title">street</span>
           <span className="hello-card-sub">
             people<br />
             in the street
@@ -110,21 +107,6 @@ END:VCARD`;
             2022 to 2024
           </span>
         </Link>
-      </section>
-
-      {/* currently */}
-      <section className="hello-now">
-        <span className="hello-now-label">currently</span>
-        <span className="hello-now-text">
-          shooting in houston, sailing out of galveston
-        </span>
-      </section>
-
-      {/* footer note */}
-      <section className="hello-footer">
-        <p className="hello-small">
-          thanks for scanning
-        </p>
       </section>
     </div>
   );

@@ -6,7 +6,7 @@ const fashionPath = (n) => `${process.env.PUBLIC_URL}/gallery/fashion/${n}.jpg`;
 const tallshipPath = (name) => `${process.env.PUBLIC_URL}/gallery/tallships/${name}.jpg`;
 
 const fashion = {
-  1: { src: fashionPath(1), alt: 'Model in a green hooded garment, colour portrait' },
+  1: { src: fashionPath(1), alt: 'Model in a green hooded garment, color portrait' },
   2: { src: fashionPath(2), alt: 'Model having an earring adjusted backstage, black and white' },
   3: { src: fashionPath(3), alt: 'Model walking the runway past a seated audience, black and white' },
   4: { src: fashionPath(4), alt: 'Model on the runway in front of a projected screen, black and white' },
@@ -15,8 +15,8 @@ const fashion = {
   7: { src: fashionPath(7), alt: 'Makeup artist finishing a model\'s eye makeup backstage, black and white' },
   10: { src: fashionPath(10), alt: 'Models lined up backstage waiting to walk, black and white' },
   11: { src: fashionPath(11), alt: 'Model in a blonde wig and sunglasses holding a prop backstage, black and white' },
-  12: { src: fashionPath(12), alt: 'Close-up of a linen dress neckline with a small gold label, colour' },
-  13: { src: fashionPath(13), alt: 'Hem of a black dress and heeled sandals mid-step, colour' },
+  12: { src: fashionPath(12), alt: 'Close-up of a linen dress neckline with a small gold label, color' },
+  13: { src: fashionPath(13), alt: 'Hem of a black dress and heeled sandals mid-step, color' },
 };
 
 const tallshipHero = {
@@ -28,7 +28,7 @@ const tallshipAlts = [
   'An open hand held up in a dark doorway, fingers dusted with grit',
   'The Kalmar Nyckel under way, flags flying, seen over the shoulders of two onlookers',
   'Crew hoisting the Texas flag up the rigging against a clear sky',
-  'Three crew at the helm of Elissa under a grey sky, one at the wheel',
+  'Three crew at the helm of Elissa under a gray sky, one at the wheel',
   'Four crew on a wooden dock, one pointing, one handling a mooring line',
   'Reflection of an orange and white hull in rippled blue water',
 ];
@@ -46,7 +46,7 @@ export const heroImages = [
   fashion[6],
 ];
 
-// Backstage frames only. Images 12 and 13 are colour in the repo and stay colour.
+// Backstage frames only. Images 12 and 13 are color in the repo and stay color.
 // TODO (missing asset): the 4x5 Grid Show photograph should close this section.
 // It is not in public/gallery today; append it here once it is.
 export const beforeTheShowImages = [2, 5, 6, 7, 10, 11, 12, 13].map((n) => fashion[n]);

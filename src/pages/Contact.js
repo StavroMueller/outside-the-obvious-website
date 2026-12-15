@@ -9,10 +9,8 @@ const Contact = () => {
       </h1>
 
       <p className="contact-intro ee-text" style={{ marginTop: '2rem' }}>
-        write to me about<br />
-        &nbsp;&nbsp;runway and backstage coverage<br />
-        &nbsp;&nbsp;editorial shoots<br />
-        &nbsp;&nbsp;prints and books<br />
+        write to me about a shoot<br />
+        &nbsp;&nbsp;or about prints and books<br />
         <br />
         find me at{' '}
         <a
@@ -37,12 +35,8 @@ const Contact = () => {
           tell me
         </h3>
         <p className="body-text ee-text" style={{ maxWidth: '500px' }}>
-          the brief<br />
-          the dates<br />
-          the budget<br />
-          <br />
-          or just<br />
-          &nbsp;&nbsp;what you have in mind
+          the dates and the brief<br />
+          &nbsp;&nbsp;(and a budget, if you have one)
         </p>
       </div>
     </section>

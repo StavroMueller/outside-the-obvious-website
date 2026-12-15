@@ -14,7 +14,8 @@ const useScrollToSection = () => {
   useEffect(() => {
     if (!hash) return;
     const target = document.getElementById(hash.slice(1));
-    if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    const prefersReducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    if (target) target.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'start' });
   }, [hash]);
 };
 
@@ -22,20 +23,17 @@ const Root = () => {
   useScrollToSection();
   const poemImages = useMemo(() => wotoFinder('fashion', 4), []);
 
-  const heroPoem = `backstage(where an hour is
-    pins and hairspray and
-    hold still
-    and somebody's now)
+  const heroPoem = `backstage(an hour
+    of pins and hairspray
+    before the doors open)
 
-    a line comes in hand
-    over hand over
-    hand over
-    morning
+    on a night watch aboard elissa
+    i haul a line
+    hand over hand
 
-    i photograph the before
-    of things
-    while the after
-    is still getting dressed`;
+    i photograph the hour before a show
+    while the models
+    are still getting dressed`;
 
   return (
     <>
@@ -92,7 +90,7 @@ const Root = () => {
             <p className="service-description ee-text">
               i shoot the hour<br />
               before the doors open<br />
-              &nbsp;&nbsp;fittings, makeup, the lineup
+              &nbsp;&nbsp;(fittings and the lineup)
             </p>
           </div>
         </Link>
@@ -129,8 +127,7 @@ const Root = () => {
           </h2>
           <p className="body-text ee-text" style={{ marginTop: '1rem' }}>
             someone pins a hem<br />
-            someone finishes an eye<br />
-            the lineup forms<br />
+            while the lineup forms<br />
             &nbsp;&nbsp;at the curtain<br />
             <br />
             i have shot this hour<br />
@@ -158,8 +155,8 @@ const Root = () => {
           </h2>
           <p className="body-text ee-text" style={{ marginTop: '1rem' }}>
             we make ready<br />
-            we sail out of galveston for the day<br />
-            &nbsp;&nbsp;once we sailed all the way to new york<br />
+            and sail out of galveston for the day<br />
+            &nbsp;&nbsp;(once all the way to new york)<br />
             <br />
             i shoot some of it on film<br />
             &nbsp;&nbsp;and develop it myself
@@ -205,8 +202,7 @@ const Root = () => {
             <h3 className="book-title">mis</h3>
             <p className="book-description ee-text">
               a book about dining<br />
-              &nbsp;&nbsp;the room, the table,<br />
-              &nbsp;&nbsp;&nbsp;the people who serve it
+              &nbsp;&nbsp;and the people who serve it
             </p>
             <span className="book-year">2022</span>
           </div>
@@ -236,14 +232,11 @@ const Root = () => {
             i run atelier actara<br />
             &nbsp;&nbsp;which produces fashion shows<br />
             so i shoot backstage<br />
-            &nbsp;&nbsp;&nbsp;from inside the work<br />
+            &nbsp;&nbsp;&nbsp;at shows we produce<br />
             <br />
             at sea i stand watches<br />
             &nbsp;&nbsp;and haul lines<br />
             &nbsp;&nbsp;&nbsp;&nbsp;aboard elissa, built 1877
-          </p>
-          <p className="about-text" style={{ marginTop: '2rem', fontStyle: 'italic', color: 'var(--text-muted)' }}>
-            currently: shooting in houston and sailing out of galveston
           </p>
         </div>
         <div>
@@ -269,8 +262,8 @@ const Root = () => {
           &nbsp;&nbsp;a shoot
         </h2>
         <p className="body-text-large ee-text" style={{ maxWidth: '500px', margin: '0 auto 2rem' }}>
-          runway, backstage, editorial<br />
-          &nbsp;&nbsp;and prints of all of it<br />
+          runway and editorial shoots<br />
+          &nbsp;&nbsp;on commission<br />
           <br />
           send the dates and the brief
         </p>
