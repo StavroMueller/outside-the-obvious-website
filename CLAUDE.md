@@ -31,7 +31,11 @@ npm ci                                   # install
 npm start                                # dev server on port 3000
 npm run build                            # production build into build/
 node tools/copy-check/check.mjs <files>  # prose checker; exit 1 on any failure
+tools/design-check/check.sh              # design gate; prints GATE PASS or one FAIL per rule
+CI=true npx react-scripts test --watchAll=false src/design.test.js  # contrast test
 ```
+
+`.github/workflows/house-rules.yml` runs all three on every pull request.
 
 A push to `master` builds and deploys to GitHub Pages through `.github/workflows/deploy.yml`.
 
@@ -150,3 +154,12 @@ per-feature spec, and a per-feature spec wins over any tool's generic defaults.
 | --- | --- | --- |
 | Banned words and phrases, em dashes, double hyphens | `tools/copy-check/check.mjs` | `node tools/copy-check/check.mjs <files>` |
 | Stubs, uniform sentence length, long paragraphs, long words | The checker's review lines | Same command; review lines never fail the run |
+| Portfolio filler words | `tools/copy-check/house-words.json` | Read by the checker |
+| Tokens only, one face, One Ground, Square, Flat, Floor, Rationed Accent | `tools/design-check/check.sh` | `tools/design-check/check.sh` |
+| AA Floor, and every ratio `DESIGN.md` states | `src/design.test.js` | `CI=true npx react-scripts test --watchAll=false src/design.test.js` |
+
+Rules with no gate: flourishes, contrast lines, metaphor, three-beat lines, claims a reader cannot
+check, a product acting like a person, decorative text, "creative" as a singular noun, the claims
+the site never makes, decoration that carries no reading, layout fixes over copy fixes, and the
+reduced-motion version of each animation. Read the text and the pages against `PRODUCT.md` and
+`DESIGN.md` for these.
