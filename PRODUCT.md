@@ -72,6 +72,23 @@ Julien approved both on 2026-12-15 from candidates drafted to the rules in this 
 one number sits in the aside as a fact, never as a punchline. The plain line names the one reader
 it is for, then gives that reader one action in the site's own words, with no wink and no hook.
 
+### Words of the trade
+
+Julien confirmed these on 2026-12-15. Use the trade's word; never the generic phrasing beside it.
+
+| Use | In place of |
+| --- | --- |
+| backstage | "behind the scenes", "BTS" |
+| runway | "catwalk", "fashion event" |
+| lineup | "line of models" |
+| fittings | "prep", "getting ready" |
+| editorial | "photoshoot", "content" |
+| brief | "project details", "requirements" |
+| watch | "shift" |
+| make ready | "prepare the ship" |
+| haul lines | "pull ropes" |
+| crew | "volunteer", "team member" |
+
 ### Person and case
 
 - **First person, lowercase.** Julien speaks as "i" to the reader, and every word on screen is
