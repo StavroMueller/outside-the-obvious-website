@@ -12,7 +12,6 @@ import PrintRoom from "./pages/PrintRoom";
 import Street from "./pages/gallery/Street";
 import Fashion from "./pages/gallery/Fashion";
 import Travel from "./pages/gallery/Travel";
-import FineArt from "./pages/gallery/FineArt";
 
 function App() {
   const [menuOpen, setMenuOpen] = React.useState(false);
@@ -22,7 +21,7 @@ function App() {
       <div className="App">
         <HashRouter>
           <a href="#main-content" className="skip-link">
-            skip to content
+            skip the menu
           </a>
           <header>
             <nav className="nav-container" aria-label="main navigation">
@@ -107,7 +106,6 @@ function App() {
               <Route path="/gallery/street" element={<Street />} />
               <Route path="/gallery/fashion" element={<Fashion />} />
               <Route path="/gallery/travel" element={<Travel />} />
-              <Route path="/gallery/fine-art" element={<FineArt />} />
               <Route path="/booking" element={<Booking />} />
               <Route path="/contact" element={<Contact />} />
             </Routes>
@@ -116,9 +114,6 @@ function App() {
           <footer className="footer" role="contentinfo">
             <span className="footer-text">
               outside the obvious
-            </span>
-            <span className="footer-text">
-              fashion & editorial photography
             </span>
             <a
               href="https://instagram.com/outsidetheobvious"

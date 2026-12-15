@@ -102,7 +102,7 @@ room cards, metadata and error messages follows `CLAUDE.md` in full.
 
 1. **Poems may use fragments and break lines where grammar does not expect a break.** This sets
    aside writing rules 15, 18 and 19 inside a poem. Kept: "i shoot the hour / before the doors
-   open / fittings, makeup, the lineup".
+   open / (fittings and the lineup)".
 2. **Poems may carry a parenthetical aside or a wink.** This sets aside writing rule 12 inside a
    poem. Kept: "take one home(it was you anyway)".
 

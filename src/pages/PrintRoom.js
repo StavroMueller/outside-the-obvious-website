@@ -15,7 +15,7 @@ const PrintRoom = () => {
           scatterIntensity={0.2}
         />
         <p className="gallery-subtitle">
-          if you were at the show, you may be in here
+          if you were at a show i photographed, find that show below and buy prints or downloads.
         </p>
       </header>
 
@@ -38,10 +38,11 @@ const PrintRoom = () => {
               </a>
             ) : (
               <p className="print-room-coming-soon">
-                gallery coming soon.{' '}
+                photographs from this show are not in the print room yet, so{' '}
                 <Link to="/contact" className="print-room-inquire-link">
-                  inquire
-                </Link>
+                  write to me
+                </Link>{' '}
+                to ask about prints.
               </p>
             )}
           </div>
@@ -50,10 +51,9 @@ const PrintRoom = () => {
 
       <div className="print-room-grid">
         <div className="print-room-item">
-          <h2 className="print-room-title">the wearables</h2>
-          <p className="print-room-meta">shirts, hats, etc.</p>
+          <h2 className="print-room-title">merch</h2>
           <p className="print-room-description">
-            the photographs, printed on shirts and hats
+            my photographs, printed on shirts and hats
           </p>
           {merchShopUrl ? (
             <a
@@ -66,10 +66,11 @@ const PrintRoom = () => {
             </a>
           ) : (
             <p className="print-room-coming-soon">
-              merch shop coming soon.{' '}
+              the merch shop is not open yet, so{' '}
               <Link to="/contact" className="print-room-inquire-link">
-                inquire
-              </Link>
+                write to me
+              </Link>{' '}
+              to ask about shirts and hats.
             </p>
           )}
         </div>
