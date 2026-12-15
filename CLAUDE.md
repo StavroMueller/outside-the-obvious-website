@@ -33,9 +33,11 @@ npm run build                            # production build into build/
 node tools/copy-check/check.mjs <files>  # prose checker; exit 1 on any failure
 tools/design-check/check.sh              # design gate; prints GATE PASS or one FAIL per rule
 CI=true npx react-scripts test --watchAll=false src/design.test.js  # contrast test
+npm run check                            # all three, over every file that holds copy
 ```
 
-`.github/workflows/house-rules.yml` runs all three on every pull request.
+**Run `npm run check` locally before opening a pull request.** GitHub Actions does not run these
+checks, so CI credits go to the deploy alone. Ruled by Julien, 2026-12-15.
 
 A push to `master` builds and deploys to GitHub Pages through `.github/workflows/deploy.yml`.
 
