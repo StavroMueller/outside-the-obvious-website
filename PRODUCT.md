@@ -139,6 +139,11 @@ Julien kept each of these in the veto pass on 2026-12-15.
    error page printing the JavaScript error and the component stack.
 10. **No borrowed verbs.** Rejected: "unlocks", "empowers", "triggers", "surfaces", "drives".
 11. **No internal jargon.** A term Julien coined is not a term the reader uses.
+12. **No portfolio filler words.** "capture", "moments", "stunning", "content" and "creative" as a
+    noun never appear on screen. Julien banned them on 2026-12-15 and kept "passion". Rejected:
+    "capturing stunning moments". Write what the photograph shows: "the lineup at the curtain".
+    The checker fails on each one through `tools/copy-check/house-words.json`, except "creative"
+    as a singular noun: "creative director" is a reader's job title, so that one is read by hand.
 
 ### No decorative text
 
