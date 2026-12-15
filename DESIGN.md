@@ -26,10 +26,13 @@ Every value lives in the `:root` block at the top of `src/App.css`. Ratios are c
 | `--bg-accent` | #1a1a1a | One step of tone for raised panels | 1.14 to 1 |
 | `--text-primary` | #f5f0e8 | Reading text, poems, headings | 17.45 to 1 |
 | `--text-secondary` | #b8b0a0 | Labels, meta lines, button borders | 9.20 to 1 |
-| `--text-muted` | #6b6560 | Asides, "currently" lines | 3.45 to 1, below the floor; moves to #8a837c (5.30 to 1, 5.05 to 1 on `--bg-secondary`) |
+| `--text-muted` | #8a837c | Asides and quiet labels | 5.30 to 1 (5.05 to 1 on `--bg-secondary`) |
 | `--accent` | #d4c4a8 | The named roles in "The Rationed Accent Rule" | 11.56 to 1 |
 | `--accent-hover` | #e8dcc8 | Hover state of an accent role | 14.62 to 1 |
 | `--border` | #2a2a2a | Hairline rules | 1.38 to 1 |
+
+`--scrim` (rgba(10, 10, 10, 0.6)) darkens the page behind the open phone menu. It carries no text,
+so it has no ratio.
 
 ### Named rules
 
@@ -44,7 +47,7 @@ Every value lives in the `:root` block at the top of `src/App.css`. Ratios are c
   `.print-room-meta` and `.book-year` in the accent.
 - **The AA Floor Rule.** Body text measures 4.5 to 1 or better on its ground; large text and the
   border of a control measure 3 to 1. Ruled by Julien, 2026-12-15. Rejected: `--text-muted` at
-  3.45 to 1.
+  #6b6560, which measured 3.45 to 1; it is now #8a837c.
 - **The One Ground Rule.** No gradients, glow or frosted glass, on any element. Source:
   `.impeccable.md`. Rejected: the `linear-gradient` that fades the nav (`src/App.css:171`) and
   the glow `box-shadow` at `src/App.css:1281`.
@@ -85,8 +88,9 @@ so it reads small at any size. Ruled by Julien, 2026-12-15. Rejected: `font-size
 Words in a poem fade in one by one, sections reveal on scroll, and the marquee scrolls. Transitions
 run 0.3s with `ease`.
 
-Every motion has a `prefers-reduced-motion` version: a crossfade or nothing.
-Today only `.reveal` has one (`src/App.css:1359`).
+Every motion has a `prefers-reduced-motion` version: a crossfade or nothing. The reduced-motion
+block in `src/App.css` stops the reveals, the poem fades, the poem images, the marquee, the hover
+transitions and smooth scrolling.
 
 ## 7. Do and do not
 
@@ -107,7 +111,8 @@ Today only `.reveal` has one (`src/App.css:1359`).
 - No numbered section markers such as "01 · work".
 - No full-width hero with a centered headline and two buttons, and no feeds, likes or counters.
 - No decoration that tells the visitor nothing.
-- No color literal in a component; `src/components/ErrorBoundary/index.js` holds five today.
+- No color literal in a component. Rejected: the five hex colors the error page held before
+  2026-12-15.
 - Never change the typeface.
 
 ## 8. Recorded design decisions

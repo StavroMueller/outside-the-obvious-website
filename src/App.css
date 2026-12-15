@@ -10,10 +10,11 @@
   --bg-accent: #1a1a1a;
   --text-primary: #f5f0e8;
   --text-secondary: #b8b0a0;
-  --text-muted: #6b6560;
+  --text-muted: #8a837c;
   --accent: #d4c4a8;
   --accent-hover: #e8dcc8;
   --border: #2a2a2a;
+  --scrim: rgba(10, 10, 10, 0.6);
 }
 
 * {
@@ -42,7 +43,6 @@
   padding: 0.8rem 1.5rem;
   background-color: var(--accent);
   color: var(--bg-primary);
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 1rem;
   letter-spacing: 0.05em;
   text-decoration: none;
@@ -85,21 +85,18 @@ body {
 
 /* typography - all lowercase, e.e. cummings style */
 .cormorant {
-  font-family: 'Cormorant Garamond', 'Cormorant', Georgia, serif;
   font-weight: 400;
   letter-spacing: 0.02em;
   text-transform: lowercase;
 }
 
 .cormorant-light {
-  font-family: 'Cormorant Garamond', 'Cormorant', Georgia, serif;
   font-weight: 300;
   letter-spacing: 0.03em;
   text-transform: lowercase;
 }
 
 .cormorant-medium {
-  font-family: 'Cormorant Garamond', 'Cormorant', Georgia, serif;
   font-weight: 500;
   letter-spacing: 0.02em;
   text-transform: lowercase;
@@ -107,7 +104,6 @@ body {
 
 /* hero typography */
 .hero-title {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(3rem, 8vw, 7rem);
   font-weight: 300;
   letter-spacing: 0.04em;
@@ -118,7 +114,6 @@ body {
 }
 
 .hero-subtitle {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(1.2rem, 2.5vw, 1.8rem);
   font-weight: 300;
   letter-spacing: 0.08em;
@@ -128,7 +123,6 @@ body {
 }
 
 .section-title {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(2rem, 4vw, 3.5rem);
   font-weight: 300;
   letter-spacing: 0.03em;
@@ -138,7 +132,6 @@ body {
 }
 
 .body-text {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(1rem, 1.5vw, 1.25rem);
   font-weight: 400;
   line-height: 1.8;
@@ -148,7 +141,6 @@ body {
 }
 
 .body-text-large {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(1.25rem, 2vw, 1.6rem);
   font-weight: 300;
   line-height: 1.9;
@@ -168,11 +160,10 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: linear-gradient(to bottom, var(--bg-primary) 0%, transparent 100%);
+  background: var(--bg-primary);
 }
 
 .nav-logo {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 1.4rem;
   font-weight: 400;
   letter-spacing: 0.15em;
@@ -183,7 +174,7 @@ body {
 }
 
 .nav-logo:hover {
-  color: var(--accent);
+  color: var(--text-secondary);
 }
 
 .nav-links {
@@ -195,7 +186,6 @@ body {
 }
 
 .nav-link {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 1rem;
   font-weight: 400;
   letter-spacing: 0.1em;
@@ -217,7 +207,7 @@ body {
   left: 0;
   width: 0;
   height: 1px;
-  background-color: var(--accent);
+  background-color: var(--text-primary);
   transition: width 0.3s ease;
 }
 
@@ -246,7 +236,6 @@ body {
 }
 
 .hero-tagline {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(1.5rem, 3vw, 2.2rem);
   font-weight: 300;
   font-style: italic;
@@ -282,7 +271,6 @@ body {
 }
 
 .service-title {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(1.8rem, 3vw, 2.5rem);
   font-weight: 400;
   letter-spacing: 0.02em;
@@ -293,11 +281,10 @@ body {
 }
 
 .service-item:hover .service-title {
-  color: var(--accent);
+  color: var(--text-primary);
 }
 
 .service-description {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 1.1rem;
   font-weight: 300;
   text-transform: lowercase;
@@ -308,7 +295,6 @@ body {
 
 /* cta button */
 .cta-button {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 1rem;
   font-weight: 500;
   letter-spacing: 0.15em;
@@ -352,7 +338,6 @@ body {
 }
 
 .gallery-title {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(2.5rem, 5vw, 4rem);
   font-weight: 300;
   letter-spacing: 0.04em;
@@ -362,7 +347,6 @@ body {
 }
 
 .gallery-subtitle {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 1.1rem;
   font-weight: 300;
   letter-spacing: 0.05em;
@@ -405,7 +389,6 @@ body {
 }
 
 .contact-intro {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(1.3rem, 2vw, 1.6rem);
   font-weight: 300;
   font-style: italic;
@@ -416,7 +399,6 @@ body {
 }
 
 .contact-email {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(1.5rem, 3vw, 2.5rem);
   font-weight: 400;
   letter-spacing: 0.05em;
@@ -429,7 +411,7 @@ body {
 }
 
 .contact-email:hover {
-  color: var(--accent);
+  color: var(--text-primary);
 }
 
 .social-links {
@@ -439,7 +421,6 @@ body {
 }
 
 .social-link {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 1rem;
   font-weight: 400;
   letter-spacing: 0.1em;
@@ -482,7 +463,6 @@ body {
 }
 
 .footer-text {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 0.9rem;
   font-weight: 300;
   letter-spacing: 0.05em;
@@ -491,7 +471,6 @@ body {
 }
 
 .footer-social {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 0.9rem;
   font-weight: 300;
   letter-spacing: 0.05em;
@@ -548,7 +527,7 @@ body {
     display: block;
     position: fixed;
     inset: 0;
-    background-color: rgba(0, 0, 0, 0.6);
+    background-color: var(--scrim);
     z-index: 999;
   }
 }
@@ -563,7 +542,6 @@ body {
 }
 
 .about-text {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(1.1rem, 1.5vw, 1.3rem);
   font-weight: 300;
   line-height: 2;
@@ -573,7 +551,6 @@ body {
 
 /* quote styling */
 .quote {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(1.5rem, 2.5vw, 2rem);
   font-weight: 300;
   font-style: italic;
@@ -581,7 +558,7 @@ body {
   text-transform: lowercase;
   color: var(--text-secondary);
   padding: 2rem 0;
-  border-left: 2px solid var(--accent);
+  border-left: 2px solid var(--border);
   padding-left: 2rem;
   margin: 3rem 0;
 }
@@ -666,7 +643,7 @@ a {
 }
 
 a:hover {
-  color: var(--accent);
+  color: var(--text-primary);
 }
 
 /* scrollbar styling */
@@ -680,7 +657,7 @@ a:hover {
 
 ::-webkit-scrollbar-thumb {
   background: var(--border);
-  border-radius: 4px;
+  border-radius: 0;
 }
 
 ::-webkit-scrollbar-thumb:hover {
@@ -689,11 +666,11 @@ a:hover {
 
 /* selection styling */
 ::selection {
-  background-color: var(--accent);
+  background-color: var(--text-secondary);
   color: var(--bg-primary);
 }
 
-/* now/next section — poetic status */
+/* now/next section, poetic status */
 .now-section {
   padding: 2rem 8vw;
   background-color: var(--bg-accent);
@@ -712,33 +689,30 @@ a:hover {
 }
 
 .now-cta {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 0.95rem;
   font-weight: 300;
   letter-spacing: 0.05em;
   text-transform: lowercase;
-  color: var(--accent);
+  color: var(--text-secondary);
   margin-left: auto;
   transition: color 0.3s ease;
 }
 
 .now-content-link:hover .now-cta {
-  color: var(--accent-hover);
+  color: var(--text-primary);
 }
 
 .now-label {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 0.85rem;
   font-weight: 500;
   letter-spacing: 0.2em;
   text-transform: lowercase;
-  color: var(--accent);
+  color: var(--text-secondary);
   padding: 0.3rem 0.8rem;
-  border: 1px solid var(--accent);
+  border: 1px solid var(--text-secondary);
 }
 
 .now-text {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 1.1rem;
   font-weight: 300;
   letter-spacing: 0.05em;
@@ -761,7 +735,6 @@ a:hover {
 }
 
 .marquee-text {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 0.9rem;
   font-weight: 300;
   letter-spacing: 0.15em;
@@ -801,7 +774,6 @@ a:hover {
 }
 
 .book-title {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(1.5rem, 2.5vw, 2rem);
   font-weight: 400;
   letter-spacing: 0.02em;
@@ -811,7 +783,6 @@ a:hover {
 }
 
 .book-description {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 1rem;
   font-weight: 300;
   line-height: 1.8;
@@ -821,11 +792,10 @@ a:hover {
 }
 
 .book-year {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 0.9rem;
   font-weight: 400;
   letter-spacing: 0.1em;
-  color: var(--accent);
+  color: var(--text-secondary);
 }
 
 /* print room section */
@@ -847,7 +817,6 @@ a:hover {
 }
 
 .print-room-title {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(1.5rem, 2.5vw, 2rem);
   font-weight: 400;
   letter-spacing: 0.02em;
@@ -857,17 +826,15 @@ a:hover {
 }
 
 .print-room-meta {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 0.9rem;
   font-weight: 400;
   letter-spacing: 0.1em;
   text-transform: lowercase;
-  color: var(--accent);
+  color: var(--text-secondary);
   margin: 0 0 1rem 0;
 }
 
 .print-room-description {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 1rem;
   font-weight: 300;
   line-height: 1.8;
@@ -877,7 +844,6 @@ a:hover {
 }
 
 .print-room-coming-soon {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 1rem;
   font-weight: 300;
   font-style: italic;
@@ -915,7 +881,6 @@ a:hover {
 
 .experience-number {
   display: block;
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(2.5rem, 4vw, 3.5rem);
   font-weight: 300;
   letter-spacing: 0.02em;
@@ -925,7 +890,6 @@ a:hover {
 }
 
 .experience-label {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 0.9rem;
   font-weight: 300;
   letter-spacing: 0.1em;
@@ -968,7 +932,7 @@ a:hover {
   }
 
   .marquee-text {
-    font-size: 0.8rem;
+    font-size: 0.85rem;
   }
 
 }
@@ -1005,7 +969,6 @@ a:hover {
   position: absolute;
   aspect-ratio: 4 / 5;
   overflow: hidden;
-  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
 }
 
 .poem-image img {
@@ -1022,7 +985,6 @@ a:hover {
   display: flex;
   flex-direction: column;
   padding: 0 4%;
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-weight: 300;
   letter-spacing: 0.05em;
   line-height: 1.35;
@@ -1054,7 +1016,7 @@ a:hover {
 }
 
 .poem-word:hover {
-  color: var(--accent) !important;
+  color: var(--text-secondary) !important;
   transform: scale(1.1) !important;
 }
 
@@ -1120,7 +1082,6 @@ a:hover {
 }
 
 .hello-text {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(1.2rem, 3vw, 1.6rem);
   font-weight: 300;
   letter-spacing: 0.03em;
@@ -1153,7 +1114,6 @@ a:hover {
 }
 
 .hello-card-title {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(1.5rem, 4vw, 2rem);
   font-weight: 300;
   letter-spacing: 0.05em;
@@ -1163,7 +1123,6 @@ a:hover {
 }
 
 .hello-card-sub {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 0.85rem;
   font-weight: 300;
   letter-spacing: 0.1em;
@@ -1183,16 +1142,14 @@ a:hover {
 }
 
 .hello-now-label {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 0.75rem;
+  font-size: 0.85rem;
   font-weight: 400;
   letter-spacing: 0.2em;
   text-transform: lowercase;
-  color: var(--accent);
+  color: var(--text-secondary);
 }
 
 .hello-now-text {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 1rem;
   font-weight: 300;
   letter-spacing: 0.05em;
@@ -1214,12 +1171,12 @@ a:hover {
 
 .cta-button-outline {
   background-color: transparent;
-  border: 1px solid var(--accent);
-  color: var(--accent);
+  border: 1px solid var(--text-secondary);
+  color: var(--text-primary);
 }
 
 .cta-button-outline:hover {
-  background-color: var(--accent);
+  background-color: var(--text-primary);
   color: var(--bg-primary);
 }
 
@@ -1230,7 +1187,6 @@ a:hover {
 }
 
 .hello-small {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 0.9rem;
   font-weight: 300;
   font-style: italic;
@@ -1277,9 +1233,6 @@ a:hover {
   transform: translateY(2px);
 }
 
-.cta-button-accent:hover {
-  box-shadow: 0 0 30px rgba(212, 196, 168, 0.15);
-}
 
 /* ---- delight: service item hover ---- */
 .service-title {
@@ -1325,7 +1278,7 @@ a:hover {
 }
 
 .book-item:hover .book-year {
-  color: var(--accent-hover);
+  color: var(--text-primary);
 }
 
 /* ---- delight: nav logo ---- */
@@ -1343,7 +1296,7 @@ a:hover {
 }
 
 .experience-item:hover .experience-number {
-  color: var(--accent);
+  color: var(--text-primary);
 }
 
 /* ---- delight: quote hover ---- */
@@ -1369,8 +1322,13 @@ a:hover {
     transition: none;
   }
 
-  .poem-word {
+  .poem-word,
+  .poem-image {
     transition: none !important;
+  }
+
+  html {
+    scroll-behavior: auto;
   }
 
   .marquee {
@@ -1395,7 +1353,7 @@ a:hover {
 }
 
 /* ---- homepage ---- */
-/* Same typefaces, colours and spacing as the rest of the site. */
+/* Same typeface, colors and spacing as the rest of the site. */
 .home-section {
   padding: 5rem 4vw;
   scroll-margin-top: 5rem;
@@ -1428,7 +1386,6 @@ a:hover {
 }
 
 .home-name {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(2.5rem, 5vw, 4rem);
   font-weight: 300;
   letter-spacing: 0.04em;
@@ -1438,7 +1395,6 @@ a:hover {
 }
 
 .home-role {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(1.2rem, 2vw, 1.5rem);
   font-weight: 300;
   letter-spacing: 0.08em;
@@ -1447,7 +1403,6 @@ a:hover {
 }
 
 .home-heading {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(2rem, 4vw, 3.5rem);
   font-weight: 300;
   letter-spacing: 0.03em;
@@ -1457,7 +1412,6 @@ a:hover {
 }
 
 .home-copy {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(1.25rem, 2vw, 1.6rem);
   font-weight: 300;
   line-height: 1.7;
@@ -1481,7 +1435,6 @@ a:hover {
 }
 
 .home-facts {
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: clamp(1rem, 1.5vw, 1.25rem);
   font-weight: 400;
   line-height: 1.8;
@@ -1514,16 +1467,12 @@ a:hover {
   gap: 0.5rem;
   padding: 1rem;
   border: 1px dashed var(--border);
-  font-family: 'Cormorant Garamond', Georgia, serif;
   font-size: 1rem;
   letter-spacing: 0.05em;
   text-align: center;
   color: var(--text-muted);
 }
 
-.home-photo-placeholder code {
-  font-size: 0.8rem;
-}
 
 @media (max-width: 768px) {
   .home-section {
@@ -1538,4 +1487,30 @@ a:hover {
     grid-template-columns: 1fr;
     padding: 0;
   }
+}
+
+/* error page */
+.error-page {
+  min-height: 100vh;
+  padding: 8rem 8vw;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.error-page-title {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 300;
+  letter-spacing: 0.02em;
+}
+
+.error-page-text {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+}
+
+.error-page-actions {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
 }
