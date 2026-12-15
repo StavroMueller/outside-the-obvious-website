@@ -174,3 +174,11 @@ These kinds of line fail ban 1. Each has a specimen.
   "the photographs, printed on shirts and hats".
 
 When one instance is flagged, find the class of fault and sweep the whole surface for that class.
+
+## Accessibility
+
+WCAG 2.2 AA, ruled by Julien on 2026-12-15: body text at 4.5 to 1 or better, large text and the
+borders of controls at 3 to 1, full keyboard use and a visible focus ring. People from a show
+open the site on a phone after an RFID or QR tap at an event, so contrast and tap size on a phone
+are working conditions on top of the floor. The tokens and their ratios are in
+`DESIGN.md`.

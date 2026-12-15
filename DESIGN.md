@@ -26,7 +26,7 @@ Every value lives in the `:root` block at the top of `src/App.css`. Ratios are c
 | `--bg-accent` | #1a1a1a | One step of tone for raised panels | 1.14 to 1 |
 | `--text-primary` | #f5f0e8 | Reading text, poems, headings | 17.45 to 1 |
 | `--text-secondary` | #b8b0a0 | Labels, meta lines, button borders | 9.20 to 1 |
-| `--text-muted` | #6b6560 | Asides, "currently" lines | 3.45 to 1, below the floor |
+| `--text-muted` | #6b6560 | Asides, "currently" lines | 3.45 to 1, below the floor; moves to #8a837c (5.30 to 1, 5.05 to 1 on `--bg-secondary`) |
 | `--accent` | #d4c4a8 | The named roles in "The Rationed Accent Rule" | 11.56 to 1 |
 | `--accent-hover` | #e8dcc8 | Hover state of an accent role | 14.62 to 1 |
 | `--border` | #2a2a2a | Hairline rules | 1.38 to 1 |
@@ -36,8 +36,15 @@ Every value lives in the `:root` block at the top of `src/App.css`. Ratios are c
 - **The Darkroom Rule.** The ground is near-black (#0a0a0a to #1a1a1a), always: no light mode, no
   light section, no cool blue and no neon. Warmth comes from the sand accent and the serif, never
   from brightness. Source: `.impeccable.md`.
-- **The Rationed Accent Rule.** The sand accent appears only in its named roles; it is never a
-  general hover color or a general link color. Julien ruled the accent rationed on 2026-12-15.
+- **The Rationed Accent Rule.** The sand accent (`--accent`, with `--accent-hover` for its hover)
+  has three roles and no others: the keyboard focus ring and the skip link; links inside copy,
+  such as the email and Instagram links in a poem and the print room's inquire link; and one
+  filled primary button per page. It is never a general hover color, a nav hover, a label color or
+  a poem-word hover. Ruled by Julien, 2026-12-15. Rejected: `.nav-logo:hover`, `.poem-word:hover`,
+  `.print-room-meta` and `.book-year` in the accent.
+- **The AA Floor Rule.** Body text measures 4.5 to 1 or better on its ground; large text and the
+  border of a control measure 3 to 1. Ruled by Julien, 2026-12-15. Rejected: `--text-muted` at
+  3.45 to 1.
 - **The One Ground Rule.** No gradients, glow or frosted glass, on any element. Source:
   `.impeccable.md`. Rejected: the `linear-gradient` that fades the nav (`src/App.css:171`) and
   the glow `box-shadow` at `src/App.css:1281`.
@@ -53,6 +60,10 @@ One face does every job, and the face never changes. Source: `.impeccable.md`.
 Letter spacing
 opens up as text gets smaller: 0.02em for reading text, 0.1em to 0.15em for labels and buttons.
 Components reach the face by inheriting it from `body`, never by naming the family.
+
+**The Floor Rule.** No text is set smaller than 0.85rem. Cormorant Garamond has a small x-height,
+so it reads small at any size. Ruled by Julien, 2026-12-15. Rejected: `font-size: 0.75rem` and
+`0.8rem` in `src/App.css`.
 
 ## 4. Corners and depth
 
