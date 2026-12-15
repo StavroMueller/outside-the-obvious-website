@@ -51,6 +51,27 @@ words keep it company.
 This section governs every word on screen. The writing rules for everything else are in
 `CLAUDE.md` under "Writing rules".
 
+### Who we write for
+
+Peers. A creative director or a magazine editor reads the site between other portfolios and knows
+the trade's words; a person from a show is looking for one gallery. Write to both as people who
+know what a lineup is.
+
+### Approved specimens
+
+Julien approved both on 2026-12-15 from candidates drafted to the rules in this file.
+
+> i have worked runway and backstage
+> since 2018
+> (more than ninety shows
+> in houston and new york)
+
+> if you were at a show i photographed, find that show below and buy prints or downloads.
+
+**Why these work:** The poem opens with a plain first-person statement a reader can check, and its
+one number sits in the aside as a fact, never as a punchline. The plain line names the one reader
+it is for, then gives that reader one action in the site's own words, with no wink and no hook.
+
 ### Person and case
 
 - **First person, lowercase.** Julien speaks as "i" to the reader, and every word on screen is
