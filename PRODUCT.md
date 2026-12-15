@@ -145,6 +145,20 @@ Julien kept each of these in the veto pass on 2026-12-15.
     The checker fails on each one through `tools/copy-check/house-words.json`, except "creative"
     as a singular noun: "creative director" is a reader's job title, so that one is read by hand.
 
+### Claims the site never makes
+
+Julien ruled all four on 2026-12-15. Each claim needs a source someone can open; with no source,
+the line goes.
+
+1. **No feeling.** Copy never says how a photograph or a shoot feels. Rejected: "effortless",
+   "beautiful".
+2. **No unmeasured number.** Every count comes from a record. "more than ninety runway shows"
+   stays only while that count holds.
+3. **No client or publication Julien has not worked with.** A brand, magazine or show is named
+   only when Julien photographed for it.
+4. **No place Julien did not shoot.** Houston, New York, Galveston and Lima appear because the
+   work was made there.
+
 ### No decorative text
 
 These kinds of line fail ban 1. Each has a specimen.
