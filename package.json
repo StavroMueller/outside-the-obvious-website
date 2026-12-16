@@ -19,7 +19,8 @@
     "start": "PUBLIC_URL=/ react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "check": "node tools/copy-check/check.mjs CLAUDE.md AGENTS.md PRODUCT.md DESIGN.md README.md docs/*.md public/index.html src/App.js src/pages/*.js src/pages/gallery/*.js src/data/*.js src/components/*/index.js && tools/design-check/check.sh && CI=true react-scripts test --watchAll=false src/design.test.js"
   },
   "eslintConfig": {
     "extends": [

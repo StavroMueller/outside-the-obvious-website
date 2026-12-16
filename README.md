@@ -12,6 +12,7 @@ npm start                                # dev server on port 3000
 npm run build                            # production build into build/
 node tools/copy-check/check.mjs <files>  # prose checker
 tools/design-check/check.sh              # design gate
+npm run check                            # prose checker, design gate and contrast test
 ```
 
 ## Rules
