@@ -1,4 +1,5 @@
 import React from "react";
+import mentorshipBookingUrl from "../data/mentorship";
 
 const Contact = () => {
   return (
@@ -26,6 +27,22 @@ const Contact = () => {
           contact@outsidetheobvious.com
         </a><br />
         <br />
+        {mentorshipBookingUrl && (
+          <>
+            for mentorship<br />
+            &nbsp;&nbsp;
+            <a
+              href={mentorshipBookingUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="poem-link"
+            >
+              book fifteen minutes with me
+            </a><br />
+            &nbsp;&nbsp;(no charge)<br />
+            <br />
+          </>
+        )}
         houston, texas<br />
         &nbsp;&nbsp;and on location
       </p>
